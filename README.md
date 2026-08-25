@@ -6,7 +6,6 @@ A quantitative portfolio management project investigating how portfolio construc
 
 The analysis uses 10 large US equities and compares unconstrained Mean-Variance Optimization with an **18% maximum position constraint**, followed by out-of-sample testing, Fama-French five-factor analysis, efficient-frontier analysis, and Monte Carlo simulation.
 
----
 
 ## Project Objective
 
@@ -16,7 +15,6 @@ The central research question is:
 
 The project examines whether limiting individual portfolio positions can reduce excessive concentration and produce a more robust allocation when evaluated outside the estimation period.
 
----
 
 ## Dataset
 
@@ -45,7 +43,6 @@ Daily adjusted closing prices are used to calculate daily returns.
 
 The out-of-sample period is kept separate from portfolio construction to evaluate performance on data that was not used during optimization.
 
----
 
 ## Methodology
 
@@ -61,7 +58,6 @@ Before portfolio construction, the project examines:
 
 A correlation heatmap is also generated to examine diversification relationships across the equity universe.
 
----
 
 ### 2. Mean-Variance Optimization
 
@@ -83,7 +79,6 @@ Two portfolio specifications are compared:
 
 This comparison demonstrates how concentration constraints affect the optimal portfolio.
 
----
 
 ### 3. Efficient Frontier
 
@@ -91,7 +86,6 @@ Efficient frontiers are constructed under both portfolio specifications.
 
 The analysis compares the feasible risk-return trade-off with and without the 18% position constraint and identifies the corresponding maximum-Sharpe portfolios.
 
----
 
 ### 4. Out-of-Sample Backtest
 
@@ -110,7 +104,6 @@ Return attribution is also calculated to identify how individual assets contribu
 
 > **Important:** The out-of-sample period is relatively short. The results should therefore be interpreted as an empirical test of the portfolios rather than evidence of persistent investment skill.
 
----
 
 ### 5. Model Validation
 
@@ -126,7 +119,6 @@ The notebook includes validation checks covering:
 
 The analysis stops if any of the required validation checks fail.
 
----
 
 ### 6. Fama-French Five-Factor Analysis
 
@@ -150,7 +142,6 @@ The model includes:
 * Coefficient stability analysis
 * Rolling market-beta analysis
 
----
 
 ### 7. Monte Carlo Simulation
 
@@ -179,7 +170,6 @@ The analysis evaluates:
 
 The purpose of the simulation is not to replace mathematical optimization, but to demonstrate the efficiency and limitations of random portfolio search.
 
----
 
 ## Key Findings
 
@@ -214,7 +204,6 @@ The simulation demonstrates that random portfolio generation can identify increa
 
 However, position constraints reduce the proportion of randomly generated portfolios that are feasible, making constrained random search substantially less efficient.
 
----
 
 ## Overall Conclusion
 
@@ -226,7 +215,6 @@ The out-of-sample analysis highlights the importance of testing portfolio decisi
 
 Finally, the Monte Carlo experiments show why simulation is useful for understanding the optimization landscape, while mathematical optimization remains more efficient for identifying the exact portfolio solution.
 
----
 
 ## Tools & Technologies
 
@@ -251,7 +239,6 @@ Finally, the Monte Carlo experiments show why simulation is useful for understan
 * Monte Carlo Simulation
 * Portfolio Return Attribution
 
----
 
 ## Repository Structure
 
@@ -264,7 +251,6 @@ portfolio-optimization-risk-analysis/
 
 The notebook contains the complete analysis, calculations, visualizations, validation checks, and results.
 
----
 
 ## Academic Context
 
